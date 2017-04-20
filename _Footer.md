@@ -1,0 +1,1 @@
+Return to [wiki home page](/bvanhoekelen/terminal-style/wiki)
