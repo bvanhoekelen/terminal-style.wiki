@@ -2,7 +2,7 @@
 - [Full list of color names](#color-names)
 - [Overview](#overview)
 
-Related: [Background colors](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-background-colors) & [Text style](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-text-style)
+Related: [background colors](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-background-colors) & [text style](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-text-style)
 
 ## Color names
 Style|Code
