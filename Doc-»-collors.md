@@ -2,7 +2,7 @@
 - [Full list of color names](#color-names)
 - [Overview](#overview)
 
-Related: [Background color](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_RTRIM) & [Text style]()
+Related: [Background color](- [Background colors](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-background-colors)) & [Text style](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-text-style))
 
 ## Color names
 Style|Code
