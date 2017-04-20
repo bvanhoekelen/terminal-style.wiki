@@ -10,9 +10,9 @@
 // Print red text 
 echo terminal_style('Here your text', 'red');
 ```
-Use can use: `default`, `yellow`, `red`, `green`, `light-gray` [...](bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-collors)
+Use can use: `default`, `yellow`, `red`, `green`, `light-gray` [...](bvanhoekelen/terminal-style/wiki/Style-%C2%BB-text-color-names)
 
-See [the full color name list here](bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-collors)
+See [the full color name list here](bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-text-color-names)
 
 ## Change background color
 ```php
