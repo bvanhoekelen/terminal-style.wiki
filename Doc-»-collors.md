@@ -5,26 +5,26 @@
 Related: [background colors](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-background-colors) & [text style](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-text-style)
 
 ## Color names
-Style|Code
+Style|Example
 --- | ---
-|`default`| echo terminal_style('Here your text', 'default');
-|`white`| echo terminal_style('Here your text', 'white');
-|`black`| echo terminal_style('Here your text', 'black');
-|`red`| echo terminal_style('Here your text', 'red');
-|`green`| echo terminal_style('Here your text', 'green');
-|`yellow`| echo terminal_style('Here your text', 'yellow');
-|`blue`| echo terminal_style('Here your text', 'blue');
-|`magenta`| echo terminal_style('Here your text', 'magenta');
-|`cyan`| echo terminal_style('Here your text', 'cyan');
-|`gray`| echo terminal_style('Here your text', 'gray');
-|`dark-gray`| echo terminal_style('Here your text', 'dark-gray');
-|`light-gray`| echo terminal_style('Here your text', 'light-gray');
-|`light-red`| echo terminal_style('Here your text', 'light-red');
-|`light-green`| echo terminal_style('Here your text', 'light-green');
-|`light-yellow`| echo terminal_style('Here your text', 'light-yellow');
-|`light-blue`| echo terminal_style('Here your text', 'light-blue');
-|`light-magenta`| echo terminal_style('Here your text', 'light-magenta');
-|`light-cyan`| echo terminal_style('Here your text', 'light-cyan');
+|`default`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-default.png" alt="PHP terminal syle tool text color default"/>
+|`white`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-white.png" alt="PHP terminal syle tool text color white"/>
+|`black`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-black.png" alt="PHP terminal syle tool text color black"/>
+|`red`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-red.png" alt="PHP terminal syle tool text color red"/>
+|`green`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-green.png" alt="PHP terminal syle tool text color green"/>
+|`yellow`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-yellow.png" alt="PHP terminal syle tool text color yellow"/>
+|`blue`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-blue.png" alt="PHP terminal syle tool text color blue"/>
+|`magenta`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-magenta.png" alt="PHP terminal syle tool text color magenta"/>
+|`cyan`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-cyan.png" alt="PHP terminal syle tool text color cyan"/>
+|`gray`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-gray.png" alt="PHP terminal syle tool text color gray"/>
+|`dark-gray`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-dark-gray.png" alt="PHP terminal syle tool text color dark-gray"/>
+|`light-gray`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-gray.png" alt="PHP terminal syle tool text color light-gray"/>
+|`light-red`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-red.png" alt="PHP terminal syle tool text color light-red"/>
+|`light-green`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-green.png" alt="PHP terminal syle tool text color light-green"/>
+|`light-yellow`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-yellow.png" alt="PHP terminal syle tool text color light-yellow"/>
+|`light-blue`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-blue.png" alt="PHP terminal syle tool text color light-blue"/>
+|`light-magenta`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-magenta.png" alt="PHP terminal syle tool text color light-magenta"/>
+|`light-cyan`| <img src="/bvanhoekelen/terminal-style/raw/master/assets/examples/text-color-light-cyan.png" alt="PHP terminal syle tool text color light-cyan"/>
 
 ## Overview
 <p align="center"><img src="/bvanhoekelen/terminal-style/raw/master/assets/terminal-all-styles.png" alt="PHP Terminal style all styles" /></p>
