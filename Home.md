@@ -6,8 +6,10 @@
 - [Installation guide](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-Installation-guide)
 - [How to use](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-How-to-use)
 - [Function overview](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-functions)
-- [Text colors](/bvanhoekelen/terminal-style/wiki/style-%C2%BB-text-colors)
-- [Background colors](/bvanhoekelen/terminal-style/wiki/Doc-%C2%BB-background-colors)
+- Text stylen
+    - [Text color names](/bvanhoekelen/terminal-style/wiki/style-%C2%BB-text-color-names)
+    - [Background color names](/bvanhoekelen/terminal-style/wiki/style-%C2%BB-background-color-names)
+    - [Text style names](/bvanhoekelen/terminal-style/wiki/style-%C2%BB-text-style-names)
 ***
 
 ## Easy to use
