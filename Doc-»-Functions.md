@@ -7,5 +7,5 @@
 Set text style
 
 ```php
-terminal_style($message, $color = null, $background = null, $style = null);
+terminal_style($message = null, $color = null, $background = null, $style = null);
 ```
